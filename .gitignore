@@ -1,0 +1,22 @@
+# Allow-list: only the research code, logs, checkpoints and figures are tracked.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/src/
+!/notebooks/
+!/logs/
+!/checkpoints/
+!/analysis/
+
+# within analysis/: scripts, results and figures only (no paper/deck builders or previews)
+/analysis/*
+!/analysis/evaluate_all_runs.py
+!/analysis/make_figures.py
+!/analysis/per_class_results.json
+!/analysis/figures/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+checkpoints/.gitkeep

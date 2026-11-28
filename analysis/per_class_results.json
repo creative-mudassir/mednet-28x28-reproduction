@@ -1,0 +1,1082 @@
+{
+  "dermamnist_baseline": {
+    "classes": [
+      "actinic_keratoses_and_intraepithelial_carcinoma",
+      "basal_cell_carcinoma",
+      "benign_keratosis-like_lesions",
+      "dermatofibroma",
+      "melanocytic_nevi",
+      "melanoma",
+      "vascular_lesions"
+    ],
+    "accuracy": 75.51122194513715,
+    "balanced_accuracy": 44.731189673240074,
+    "macro_f1": 0.48105133529511546,
+    "auc": 0.9234211438739052,
+    "per_class": {
+      "actinic_keratoses_and_intraepithelial_carcinoma": {
+        "precision": 0.3953488372093023,
+        "recall": 0.25757575757575757,
+        "f1": 0.3119266055045872,
+        "support": 66
+      },
+      "basal_cell_carcinoma": {
+        "precision": 0.5327102803738317,
+        "recall": 0.5533980582524272,
+        "f1": 0.5428571428571428,
+        "support": 103
+      },
+      "benign_keratosis-like_lesions": {
+        "precision": 0.5535714285714286,
+        "recall": 0.42272727272727273,
+        "f1": 0.4793814432989691,
+        "support": 220
+      },
+      "dermatofibroma": {
+        "precision": 1.0,
+        "recall": 0.043478260869565216,
+        "f1": 0.08333333333333333,
+        "support": 23
+      },
+      "melanocytic_nevi": {
+        "precision": 0.8254901960784313,
+        "recall": 0.941834451901566,
+        "f1": 0.8798328108672936,
+        "support": 1341
+      },
+      "melanoma": {
+        "precision": 0.48507462686567165,
+        "recall": 0.2914798206278027,
+        "f1": 0.3641456582633053,
+        "support": 223
+      },
+      "vascular_lesions": {
+        "precision": 0.8181818181818182,
+        "recall": 0.6206896551724138,
+        "f1": 0.7058823529411765,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        15,
+        14,
+        0,
+        16,
+        4,
+        0
+      ],
+      [
+        7,
+        57,
+        11,
+        0,
+        25,
+        1,
+        2
+      ],
+      [
+        9,
+        11,
+        93,
+        0,
+        88,
+        19,
+        0
+      ],
+      [
+        4,
+        6,
+        2,
+        1,
+        9,
+        1,
+        0
+      ],
+      [
+        1,
+        10,
+        26,
+        0,
+        1263,
+        41,
+        0
+      ],
+      [
+        5,
+        6,
+        21,
+        0,
+        124,
+        65,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        5,
+        3,
+        18
+      ]
+    ],
+    "dataset": "dermamnist",
+    "use_cbam": true,
+    "technique": "none (early-stopped)",
+    "epochs": 26
+  },
+  "dermamnist_cbam_combined": {
+    "classes": [
+      "actinic_keratoses_and_intraepithelial_carcinoma",
+      "basal_cell_carcinoma",
+      "benign_keratosis-like_lesions",
+      "dermatofibroma",
+      "melanocytic_nevi",
+      "melanoma",
+      "vascular_lesions"
+    ],
+    "accuracy": 56.55860349127182,
+    "balanced_accuracy": 60.44195478725538,
+    "macro_f1": 0.4808816883890903,
+    "auc": 0.8961845871403286,
+    "per_class": {
+      "actinic_keratoses_and_intraepithelial_carcinoma": {
+        "precision": 0.3508771929824561,
+        "recall": 0.6060606060606061,
+        "f1": 0.4444444444444444,
+        "support": 66
+      },
+      "basal_cell_carcinoma": {
+        "precision": 0.4,
+        "recall": 0.5825242718446602,
+        "f1": 0.4743083003952569,
+        "support": 103
+      },
+      "benign_keratosis-like_lesions": {
+        "precision": 0.3460490463215259,
+        "recall": 0.5772727272727273,
+        "f1": 0.43270868824531517,
+        "support": 220
+      },
+      "dermatofibroma": {
+        "precision": 0.16981132075471697,
+        "recall": 0.391304347826087,
+        "f1": 0.23684210526315788,
+        "support": 23
+      },
+      "melanocytic_nevi": {
+        "precision": 0.9834938101788171,
+        "recall": 0.5331841909023117,
+        "f1": 0.6914893617021277,
+        "support": 1341
+      },
+      "melanoma": {
+        "precision": 0.28804347826086957,
+        "recall": 0.7130044843049327,
+        "f1": 0.4103225806451613,
+        "support": 223
+      },
+      "vascular_lesions": {
+        "precision": 0.5714285714285714,
+        "recall": 0.8275862068965517,
+        "f1": 0.676056338028169,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        40,
+        14,
+        4,
+        2,
+        0,
+        6,
+        0
+      ],
+      [
+        14,
+        60,
+        12,
+        6,
+        1,
+        7,
+        3
+      ],
+      [
+        22,
+        14,
+        127,
+        5,
+        6,
+        46,
+        0
+      ],
+      [
+        1,
+        5,
+        3,
+        9,
+        2,
+        3,
+        0
+      ],
+      [
+        20,
+        45,
+        191,
+        28,
+        715,
+        329,
+        13
+      ],
+      [
+        16,
+        11,
+        29,
+        3,
+        3,
+        159,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        24
+      ]
+    ],
+    "dataset": "dermamnist",
+    "use_cbam": true,
+    "technique": "sampler+alpha",
+    "epochs": 70
+  },
+  "dermamnist_nocbam_alpha": {
+    "classes": [
+      "actinic_keratoses_and_intraepithelial_carcinoma",
+      "basal_cell_carcinoma",
+      "benign_keratosis-like_lesions",
+      "dermatofibroma",
+      "melanocytic_nevi",
+      "melanoma",
+      "vascular_lesions"
+    ],
+    "accuracy": 68.7780548628429,
+    "balanced_accuracy": 60.28583804730977,
+    "macro_f1": 0.5085505541955558,
+    "auc": 0.9169556826248206,
+    "per_class": {
+      "actinic_keratoses_and_intraepithelial_carcinoma": {
+        "precision": 0.36082474226804123,
+        "recall": 0.5303030303030303,
+        "f1": 0.4294478527607362,
+        "support": 66
+      },
+      "basal_cell_carcinoma": {
+        "precision": 0.39416058394160586,
+        "recall": 0.5242718446601942,
+        "f1": 0.45,
+        "support": 103
+      },
+      "benign_keratosis-like_lesions": {
+        "precision": 0.4505928853754941,
+        "recall": 0.5181818181818182,
+        "f1": 0.4820295983086681,
+        "support": 220
+      },
+      "dermatofibroma": {
+        "precision": 0.1836734693877551,
+        "recall": 0.391304347826087,
+        "f1": 0.25,
+        "support": 23
+      },
+      "melanocytic_nevi": {
+        "precision": 0.9405756731662024,
+        "recall": 0.7554064131245339,
+        "f1": 0.8378825475599669,
+        "support": 1341
+      },
+      "melanoma": {
+        "precision": 0.3746312684365782,
+        "recall": 0.5695067264573991,
+        "f1": 0.45195729537366547,
+        "support": 223
+      },
+      "vascular_lesions": {
+        "precision": 0.5094339622641509,
+        "recall": 0.9310344827586207,
+        "f1": 0.6585365853658537,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        35,
+        15,
+        9,
+        2,
+        1,
+        4,
+        0
+      ],
+      [
+        19,
+        54,
+        8,
+        14,
+        2,
+        4,
+        2
+      ],
+      [
+        22,
+        21,
+        114,
+        7,
+        21,
+        34,
+        1
+      ],
+      [
+        2,
+        6,
+        1,
+        9,
+        4,
+        1,
+        0
+      ],
+      [
+        10,
+        30,
+        90,
+        14,
+        1013,
+        168,
+        16
+      ],
+      [
+        9,
+        10,
+        31,
+        3,
+        36,
+        127,
+        7
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        27
+      ]
+    ],
+    "dataset": "dermamnist",
+    "use_cbam": false,
+    "technique": "alpha",
+    "epochs": 70
+  },
+  "dermamnist_cbam_uniform": {
+    "classes": [
+      "actinic_keratoses_and_intraepithelial_carcinoma",
+      "basal_cell_carcinoma",
+      "benign_keratosis-like_lesions",
+      "dermatofibroma",
+      "melanocytic_nevi",
+      "melanoma",
+      "vascular_lesions"
+    ],
+    "accuracy": 77.45635910224439,
+    "balanced_accuracy": 53.979685298997126,
+    "macro_f1": 0.5699175698624444,
+    "auc": 0.9213023004257622,
+    "per_class": {
+      "actinic_keratoses_and_intraepithelial_carcinoma": {
+        "precision": 0.5,
+        "recall": 0.42424242424242425,
+        "f1": 0.45901639344262296,
+        "support": 66
+      },
+      "basal_cell_carcinoma": {
+        "precision": 0.5408163265306123,
+        "recall": 0.5145631067961165,
+        "f1": 0.527363184079602,
+        "support": 103
+      },
+      "benign_keratosis-like_lesions": {
+        "precision": 0.5846153846153846,
+        "recall": 0.5181818181818182,
+        "f1": 0.5493975903614458,
+        "support": 220
+      },
+      "dermatofibroma": {
+        "precision": 0.375,
+        "recall": 0.2608695652173913,
+        "f1": 0.3076923076923077,
+        "support": 23
+      },
+      "melanocytic_nevi": {
+        "precision": 0.8635734072022161,
+        "recall": 0.9299030574198359,
+        "f1": 0.8955116696588868,
+        "support": 1341
+      },
+      "melanoma": {
+        "precision": 0.48255813953488375,
+        "recall": 0.3721973094170404,
+        "f1": 0.42025316455696204,
+        "support": 223
+      },
+      "vascular_lesions": {
+        "precision": 0.9166666666666666,
+        "recall": 0.7586206896551724,
+        "f1": 0.8301886792452831,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        28,
+        12,
+        10,
+        0,
+        5,
+        11,
+        0
+      ],
+      [
+        10,
+        53,
+        13,
+        4,
+        13,
+        9,
+        1
+      ],
+      [
+        11,
+        9,
+        114,
+        2,
+        64,
+        20,
+        0
+      ],
+      [
+        0,
+        6,
+        1,
+        6,
+        8,
+        2,
+        0
+      ],
+      [
+        3,
+        10,
+        34,
+        2,
+        1247,
+        45,
+        0
+      ],
+      [
+        4,
+        6,
+        21,
+        2,
+        106,
+        83,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        1,
+        2,
+        22
+      ]
+    ],
+    "dataset": "dermamnist",
+    "use_cbam": true,
+    "technique": "none",
+    "epochs": 70
+  },
+  "dermamnist_cbam_alpha": {
+    "classes": [
+      "actinic_keratoses_and_intraepithelial_carcinoma",
+      "basal_cell_carcinoma",
+      "benign_keratosis-like_lesions",
+      "dermatofibroma",
+      "melanocytic_nevi",
+      "melanoma",
+      "vascular_lesions"
+    ],
+    "accuracy": 66.93266832917706,
+    "balanced_accuracy": 59.26425617806947,
+    "macro_f1": 0.5140716638047093,
+    "auc": 0.9144985291390932,
+    "per_class": {
+      "actinic_keratoses_and_intraepithelial_carcinoma": {
+        "precision": 0.34615384615384615,
+        "recall": 0.5454545454545454,
+        "f1": 0.4235294117647059,
+        "support": 66
+      },
+      "basal_cell_carcinoma": {
+        "precision": 0.4050632911392405,
+        "recall": 0.6213592233009708,
+        "f1": 0.4904214559386973,
+        "support": 103
+      },
+      "benign_keratosis-like_lesions": {
+        "precision": 0.46638655462184875,
+        "recall": 0.5045454545454545,
+        "f1": 0.4847161572052402,
+        "support": 220
+      },
+      "dermatofibroma": {
+        "precision": 0.13793103448275862,
+        "recall": 0.34782608695652173,
+        "f1": 0.19753086419753085,
+        "support": 23
+      },
+      "melanocytic_nevi": {
+        "precision": 0.9477832512315271,
+        "recall": 0.7173750932140194,
+        "f1": 0.8166383701188455,
+        "support": 1341
+      },
+      "melanoma": {
+        "precision": 0.3458646616541353,
+        "recall": 0.6188340807174888,
+        "f1": 0.4437299035369775,
+        "support": 223
+      },
+      "vascular_lesions": {
+        "precision": 0.696969696969697,
+        "recall": 0.7931034482758621,
+        "f1": 0.7419354838709677,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        36,
+        11,
+        9,
+        3,
+        1,
+        6,
+        0
+      ],
+      [
+        16,
+        64,
+        5,
+        9,
+        2,
+        5,
+        2
+      ],
+      [
+        25,
+        24,
+        111,
+        8,
+        18,
+        34,
+        0
+      ],
+      [
+        2,
+        6,
+        2,
+        8,
+        4,
+        1,
+        0
+      ],
+      [
+        11,
+        39,
+        87,
+        24,
+        962,
+        212,
+        6
+      ],
+      [
+        13,
+        13,
+        24,
+        6,
+        27,
+        138,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        3,
+        23
+      ]
+    ],
+    "dataset": "dermamnist",
+    "use_cbam": true,
+    "technique": "alpha",
+    "epochs": 70
+  },
+  "bloodmnist_cbam_alpha": {
+    "classes": [
+      "basophil",
+      "eosinophil",
+      "erythroblast",
+      "immature_granulocytes(myelocytes,_metamyelocytes_and_promyelocytes)",
+      "lymphocyte",
+      "monocyte",
+      "neutrophil",
+      "platelet"
+    ],
+    "accuracy": 95.76147325343467,
+    "balanced_accuracy": 95.63541895599185,
+    "macro_f1": 0.95357672993226,
+    "auc": 0.9978377096514347,
+    "per_class": {
+      "basophil": {
+        "precision": 0.9027237354085603,
+        "recall": 0.9508196721311475,
+        "f1": 0.9261477045908184,
+        "support": 244
+      },
+      "eosinophil": {
+        "precision": 0.9951845906902087,
+        "recall": 0.9935897435897436,
+        "f1": 0.9943865276663993,
+        "support": 624
+      },
+      "erythroblast": {
+        "precision": 0.9899665551839465,
+        "recall": 0.9517684887459807,
+        "f1": 0.9704918032786886,
+        "support": 311
+      },
+      "immature_granulocytes(myelocytes,_metamyelocytes_and_promyelocytes)": {
+        "precision": 0.911190053285968,
+        "recall": 0.8860103626943006,
+        "f1": 0.8984238178633975,
+        "support": 579
+      },
+      "lymphocyte": {
+        "precision": 0.94,
+        "recall": 0.9670781893004116,
+        "f1": 0.9533468559837728,
+        "support": 243
+      },
+      "monocyte": {
+        "precision": 0.9013605442176871,
+        "recall": 0.9330985915492958,
+        "f1": 0.916955017301038,
+        "support": 284
+      },
+      "neutrophil": {
+        "precision": 0.9713855421686747,
+        "recall": 0.9684684684684685,
+        "f1": 0.9699248120300752,
+        "support": 666
+      },
+      "platelet": {
+        "precision": 0.9978768577494692,
+        "recall": 1.0,
+        "f1": 0.9989373007438895,
+        "support": 470
+      }
+    },
+    "confusion_matrix": [
+      [
+        232,
+        0,
+        0,
+        6,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        1,
+        620,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        296,
+        6,
+        4,
+        3,
+        0,
+        1
+      ],
+      [
+        21,
+        1,
+        2,
+        513,
+        5,
+        19,
+        18,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        5,
+        235,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        12,
+        6,
+        265,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        19,
+        0,
+        1,
+        645,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        470
+      ]
+    ],
+    "dataset": "bloodmnist",
+    "use_cbam": true,
+    "technique": "alpha",
+    "epochs": 70
+  },
+  "bloodmnist_nocbam_alpha": {
+    "classes": [
+      "basophil",
+      "eosinophil",
+      "erythroblast",
+      "immature_granulocytes(myelocytes,_metamyelocytes_and_promyelocytes)",
+      "lymphocyte",
+      "monocyte",
+      "neutrophil",
+      "platelet"
+    ],
+    "accuracy": 95.878398129202,
+    "balanced_accuracy": 95.63155320210988,
+    "macro_f1": 0.9541381037006396,
+    "auc": 0.9975984270101133,
+    "per_class": {
+      "basophil": {
+        "precision": 0.91015625,
+        "recall": 0.9549180327868853,
+        "f1": 0.932,
+        "support": 244
+      },
+      "eosinophil": {
+        "precision": 0.9936102236421726,
+        "recall": 0.9967948717948718,
+        "f1": 0.9952,
+        "support": 624
+      },
+      "erythroblast": {
+        "precision": 0.9769736842105263,
+        "recall": 0.954983922829582,
+        "f1": 0.9658536585365853,
+        "support": 311
+      },
+      "immature_granulocytes(myelocytes,_metamyelocytes_and_promyelocytes)": {
+        "precision": 0.9121265377855887,
+        "recall": 0.8963730569948186,
+        "f1": 0.9041811846689896,
+        "support": 579
+      },
+      "lymphocyte": {
+        "precision": 0.9330708661417323,
+        "recall": 0.9753086419753086,
+        "f1": 0.9537223340040242,
+        "support": 243
+      },
+      "monocyte": {
+        "precision": 0.9178571428571428,
+        "recall": 0.9049295774647887,
+        "f1": 0.9113475177304965,
+        "support": 284
+      },
+      "neutrophil": {
+        "precision": 0.9743975903614458,
+        "recall": 0.9714714714714715,
+        "f1": 0.9729323308270676,
+        "support": 666
+      },
+      "platelet": {
+        "precision": 1.0,
+        "recall": 0.9957446808510638,
+        "f1": 0.997867803837953,
+        "support": 470
+      }
+    },
+    "confusion_matrix": [
+      [
+        233,
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        622,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        297,
+        7,
+        4,
+        2,
+        0,
+        0
+      ],
+      [
+        18,
+        1,
+        1,
+        519,
+        6,
+        18,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        3,
+        237,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        16,
+        7,
+        257,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        16,
+        0,
+        0,
+        647,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        468
+      ]
+    ],
+    "dataset": "bloodmnist",
+    "use_cbam": false,
+    "technique": "alpha",
+    "epochs": 70
+  },
+  "octmnist_cbam_alpha": {
+    "classes": [
+      "choroidal_neovascularization",
+      "diabetic_macular_edema",
+      "drusen",
+      "normal"
+    ],
+    "accuracy": 81.2,
+    "balanced_accuracy": 81.19999999999999,
+    "macro_f1": 0.8051458481924358,
+    "auc": 0.9650080000000001,
+    "per_class": {
+      "choroidal_neovascularization": {
+        "precision": 0.7633333333333333,
+        "recall": 0.916,
+        "f1": 0.8327272727272728,
+        "support": 250
+      },
+      "diabetic_macular_edema": {
+        "precision": 0.8105263157894737,
+        "recall": 0.924,
+        "f1": 0.8635514018691589,
+        "support": 250
+      },
+      "drusen": {
+        "precision": 0.8711656441717791,
+        "recall": 0.568,
+        "f1": 0.6876513317191283,
+        "support": 250
+      },
+      "normal": {
+        "precision": 0.8333333333333334,
+        "recall": 0.84,
+        "f1": 0.8366533864541833,
+        "support": 250
+      }
+    },
+    "confusion_matrix": [
+      [
+        229,
+        17,
+        3,
+        1
+      ],
+      [
+        12,
+        231,
+        2,
+        5
+      ],
+      [
+        59,
+        13,
+        142,
+        36
+      ],
+      [
+        0,
+        24,
+        16,
+        210
+      ]
+    ],
+    "dataset": "octmnist",
+    "use_cbam": true,
+    "technique": "alpha",
+    "epochs": 15
+  },
+  "octmnist_nocbam_alpha": {
+    "classes": [
+      "choroidal_neovascularization",
+      "diabetic_macular_edema",
+      "drusen",
+      "normal"
+    ],
+    "accuracy": 76.3,
+    "balanced_accuracy": 76.30000000000001,
+    "macro_f1": 0.7507041920326307,
+    "auc": 0.9484333333333332,
+    "per_class": {
+      "choroidal_neovascularization": {
+        "precision": 0.6511627906976745,
+        "recall": 0.896,
+        "f1": 0.7542087542087542,
+        "support": 250
+      },
+      "diabetic_macular_edema": {
+        "precision": 0.8297101449275363,
+        "recall": 0.916,
+        "f1": 0.870722433460076,
+        "support": 250
+      },
+      "drusen": {
+        "precision": 0.7535211267605634,
+        "recall": 0.428,
+        "f1": 0.5459183673469388,
+        "support": 250
+      },
+      "normal": {
+        "precision": 0.8529411764705882,
+        "recall": 0.812,
+        "f1": 0.8319672131147541,
+        "support": 250
+      }
+    },
+    "confusion_matrix": [
+      [
+        224,
+        23,
+        2,
+        1
+      ],
+      [
+        12,
+        229,
+        4,
+        5
+      ],
+      [
+        101,
+        13,
+        107,
+        29
+      ],
+      [
+        7,
+        11,
+        29,
+        203
+      ]
+    ],
+    "dataset": "octmnist",
+    "use_cbam": false,
+    "technique": "alpha",
+    "epochs": 15
+  }
+}

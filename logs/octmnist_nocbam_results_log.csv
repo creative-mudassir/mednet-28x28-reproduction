@@ -1,0 +1,2 @@
+Run,IMG_SIZE,Use_CBAM,Best_Val_Acc,Test_Acc,Test_AUC,Test_Loss,Train_Time(min)
+1,28,False,87.38,76.30,0.9484,0.2963,239.72
