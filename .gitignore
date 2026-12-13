@@ -8,6 +8,7 @@
 !/logs/
 !/checkpoints/
 !/analysis/
+!/agent_logs/
 
 # within analysis/: scripts, results and figures only (no paper/deck builders or previews)
 /analysis/*
