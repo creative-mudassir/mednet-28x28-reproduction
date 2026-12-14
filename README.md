@@ -26,6 +26,7 @@ inverse-frequency weighted sampling.
 | `reproduce.py` | One command: data, inference on all checkpoints, figures and tables |
 | `agent_logs/` | Full AI-agent session log (Claude Code), see the Agent audit in the report |
 | `report/` | Seminar reproducibility report (MLRC format) |
+| `slides/` | Final defense presentation |
 
 ## Runs reported in the paper
 
