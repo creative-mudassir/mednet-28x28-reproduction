@@ -3,6 +3,9 @@
 !/.gitignore
 !/README.md
 !/requirements.txt
+!/reproduce.py
+!/agent_logs/
+!/report/
 !/src/
 !/notebooks/
 !/logs/
@@ -15,6 +18,7 @@
 !/analysis/evaluate_all_runs.py
 !/analysis/make_figures.py
 !/analysis/per_class_results.json
+!/analysis/tables.md
 !/analysis/figures/
 
 __pycache__/

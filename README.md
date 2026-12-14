@@ -22,6 +22,10 @@ inverse-frequency weighted sampling.
 | `checkpoints/` | Best-validation-accuracy weights of every reported run (see the table below) |
 | `analysis/evaluate_all_runs.py` | Re-runs test inference on every checkpoint and writes the per-class metrics in `per_class_results.json` |
 | `analysis/make_figures.py` | Produces the figures in `analysis/figures/` |
+| `analysis/tables.md` | Tables 2 to 5 of the report, written by `reproduce.py` |
+| `reproduce.py` | One command: data, inference on all checkpoints, figures and tables |
+| `agent_logs/` | Full AI-agent session log (Claude Code), see the Agent audit in the report |
+| `report/` | Seminar reproducibility report (MLRC format) |
 
 ## Runs reported in the paper
 
@@ -50,20 +54,20 @@ so those rows are not replication evidence (see the paper).
 ```bash
 python -m venv venv
 venv\Scripts\activate            # Linux/macOS: source venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.txt   # exact versions, CPU wheels of PyTorch
 
-python src/prepare_dataset.py --dataset dermamnist --size 28   # also: bloodmnist, octmnist
+python reproduce.py
 ```
 
-* **Training:** run the notebook of the configuration you want from `notebooks/`. The notebooks
-  import `src/model.py` unchanged and apply the imbalance remedies and the disabling of early
-  stopping at runtime. The early-stopped DermaMNIST baseline is the plain released setting:
-  `python src/train.py --data_root data/dermamnist --num_classes 7`.
-* **Per-class metrics from the released checkpoints:** `python analysis/evaluate_all_runs.py`,
-  then `python analysis/make_figures.py`.
+`reproduce.py` downloads any missing MedMNIST split from the official release (Zenodo), re-runs
+test inference on all nine checkpoints, redraws every figure and prints Tables 2 to 5 (also written
+to `analysis/tables.md`). It takes about 4 minutes on a laptop CPU and gives the exact numbers in
+the report. It re-evaluates the trained weights; it does not retrain them.
 
-The datasets themselves are not included. `prepare_dataset.py` downloads them from the official
-MedMNIST release (Zenodo).
+To retrain a configuration, run its notebook from `notebooks/` (about 18 CPU-hours for all of them).
+The notebooks import `src/model.py` unchanged and apply the imbalance remedies and the disabling of
+early stopping at runtime. The early-stopped DermaMNIST baseline is the plain released setting:
+`python src/train.py --data_root data/dermamnist --num_classes 7`.
 
 ## Notes
 
